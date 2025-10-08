@@ -1,0 +1,49 @@
+/* resources/css/search.css */
+
+.search-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.search-input {
+    border-radius: 50px;
+    padding: 15px 25px;
+    border: 2px solid #ddd;
+    transition: all 0.4s ease;
+    font-size: 1rem;
+    padding-right: 60px; /* Make space for the icon */
+}
+
+.search-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.search-btn {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #aaa;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.search-btn:hover {
+    color: #007bff;
+}
+
+.search-container form {
+    position: relative;
+}
+
+.search-input::placeholder {
+    color: #aaa;
+}
